@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Repository: the skill moved to `materialize/` at the root; the Claude Code marketplace files were removed. Claude Code users copy the folder into `~/.claude/skills/`. Skill files unchanged.
+
 ## 0.1.0 (2026-12-03)
 
 First version in git: the draft as tested in Claude Science on 2026-12-02 and 2026-12-03.
